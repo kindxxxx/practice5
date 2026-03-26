@@ -1,1 +1,17 @@
  
+Store: SuperMart
+Date: 2026-03-26
+Time: 14:32
+
+1x Apple           120 KZT
+2x Banana          200 KZT
+1x Milk 1L         350 KZT
+3x Chocolate Bar   450 KZT
+1x Bread           180 KZT
+
+Subtotal: 1300 KZT
+Tax (12%): 156 KZT
+Total: 1456 KZT
+
+Thank you for shopping with SuperMart!
+Visit us again: www.supermart.kz
